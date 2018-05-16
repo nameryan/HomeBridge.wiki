@@ -1,0 +1,1 @@
+在树莓派上安装homebridge
